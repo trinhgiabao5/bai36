@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu hỏi 08 - Lý thuyết JavaScript</title>
+    <style>
+        * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+        body { background: #f8fafc; color: #1e293b; padding: 40px; }
+        .container { max-width: 850px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        h1 { color: #1e3a8a; margin-bottom: 25px; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px; }
+        .q-item { margin-bottom: 25px; }
+        .q-item h3 { color: #2563eb; margin-bottom: 8px; }
+        .q-item p, .q-item li { line-height: 1.6; font-size: 16px; }
+        .q-item ul { padding-left: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Trả Lời Câu Hỏi 08 - Lý Thuyết JavaScript</h1>
+
+        <div class="q-item">
+            <h3>1. JavaScript là gì? Nó được dùng để làm gì trong thiết kế web?</h3>
+            <p><strong>Trả lời:</strong> JavaScript là một ngôn ngữ lập trình thông dịch, nhẹ, hướng đối tượng, cho phép tạo nội dung cập nhật động, điều khiển đa phương tiện, hình động và mọi thứ trên trang web (ngoài HTML và CSS tĩnh).</p>
+        </div>
+
+        <div class="q-item">
+            <h3>2. Các kiểu dữ liệu chính trong JavaScript là những kiểu nào?</h3>
+            <p><strong>Trả lời:</strong> JavaScript có 2 nhóm kiểu dữ liệu chính:</p>
+            <ul>
+                <li><strong>Kiểu nguyên thủy (Primitive):</strong> <code>String</code>, <code>Number</code>, <code>BigInt</code>, <code>Boolean</code>, <code>Undefined</code>, <code>Null</code>, <code>Symbol</code>.</li>
+                <li><strong>Kiểu tham chiếu (Reference):</strong> <code>Object</code> (bao gồm Array, Function, Date...).</li>
+            </ul>
+        </div>
+
+        <div class="q-item">
+            <h3>3. Sự khác biệt giữa var, let và const trong JavaScript là gì?</h3>
+            <p><strong>Trả lời:</strong></p>
+            <ul>
+                <li><code>var</code>: Có phạm vi hàm (function scope), hỗ trợ hoisting (gọi trước khi khai báo sẽ trả về undefined), có thể khai báo lại và gán lại giá trị.</li>
+                <li><code>let</code>: Có phạm vi khối (block scope), không hỗ trợ hoisting đầy đủ (gọi trước sẽ báo lỗi ReferenceError), có thể gán lại giá trị nhưng không được khai báo lại trong cùng scope.</li>
+                <li><code>const</code>: Có phạm vi khối (block scope), dùng để khai báo hằng số, bắt buộc phải gán giá trị ngay khi khai báo và không thể gán lại hay khai báo lại.</li>
+            </ul>
+        </div>
+
+        <div class="q-item">
+            <h3>4. JavaScript có phải là ngôn ngữ lập trình đơn luồng không? Giải thích ngắn gọn.</h3>
+            <p><strong>Trả lời:</strong> Đúng, JavaScript là ngôn ngữ đơn luồng (single-threaded), nghĩa là nó chỉ thực hiện một câu lệnh tại một thời điểm trên một luồng chính (main thread). Tuy nhiên, thông qua cơ chế <strong>Event Loop</strong> và các Web APIs (setTimeout, Fetch...), JS có thể xử lý các tác vụ bất đồng bộ một cách mượt mà mà không bị treo giao diện.</p>
+        </div>
+
+        <div class="q-item">
+            <h3>5. Hàm delete trong JavaScript có tác dụng gì?</h3>
+            <p><strong>Trả lời:</strong> Toán tử/hàm <code>delete</code> dùng để xóa một thuộc tính ra khỏi một đối tượng (object). Nếu xóa thành công hoặc thuộc tính không tồn tại, nó trả về <code>true</code>; trả về <code>false nếu thuộc tính đó là không thể cấu hình (non-configurable). Lưu ý: `delete` không dùng để xóa biến cục bộ hoặc phần tử mảng trực tiếp (mà chỉ gán phần tử mảng thành `undefined`).</em></p>
+        </div>
+    </div>
+</body>
+</html>
